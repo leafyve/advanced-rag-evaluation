@@ -1,0 +1,79 @@
+[
+  {
+    "metric": "groundedness",
+    "clusters": 94,
+    "largest": 3,
+    "delta_low": 0.08445673913848663,
+    "delta_high": 0.2987486412810534
+  },
+  {
+    "metric": "unsupported_rate",
+    "clusters": 94,
+    "largest": 3,
+    "delta_low": -0.248,
+    "delta_high": -0.1065483098795881
+  },
+  {
+    "metric": "false_assertions",
+    "clusters": 94,
+    "largest": 3,
+    "delta_low": -0.2727272727272727,
+    "delta_high": -0.07142857142857142
+  },
+  {
+    "metric": "yield",
+    "clusters": 94,
+    "largest": 3,
+    "delta_low": -0.05645161290322581,
+    "delta_high": 0.05645161290322581
+  },
+  {
+    "metric": "coverage",
+    "clusters": 94,
+    "largest": 3,
+    "delta_low": -0.24409899621325962,
+    "delta_high": -0.11382113821138212
+  },
+  {
+    "metric": "accuracy",
+    "clusters": 94,
+    "largest": 3,
+    "delta_low": -0.1074380165289256,
+    "delta_high": 0.040992074244682215
+  },
+  {
+    "metric": "selective_accuracy",
+    "clusters": 94,
+    "largest": 3,
+    "delta_low": 0.014975477219189626,
+    "delta_high": 0.1578815628815628
+  },
+  {
+    "metric": "incorrect_abstention",
+    "clusters": 94,
+    "largest": 3,
+    "delta_low": 0.09722222222222224,
+    "delta_high": 0.27692307692307694
+  },
+  {
+    "metric": "wrong_polarity",
+    "clusters": 94,
+    "largest": 3,
+    "delta_low": -0.026086956521739132,
+    "delta_high": 0.0
+  },
+  {
+    "metric": "unsupported_correct",
+    "clusters": 94,
+    "largest": 3,
+    "delta_low": -0.16281575781876503,
+    "delta_high": -0.0423728813559322
+  },
+  {
+    "metric": "all_refs_annotated",
+    "clusters": 94,
+    "largest": 3,
+    "delta_low": -0.14962565019080976,
+    "delta_high": 0.10838297334849044
+  }
+]

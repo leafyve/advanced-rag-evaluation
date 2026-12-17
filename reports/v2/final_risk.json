@@ -1,0 +1,44 @@
+[
+  {
+    "system": "3b-verbal",
+    "threshold": 0.9,
+    "coverage": 0.38333333333333336,
+    "risk": 0.3695652173913043
+  },
+  {
+    "system": "3b-verbal",
+    "threshold": 0.65,
+    "coverage": 0.425,
+    "risk": 0.39215686274509803
+  },
+  {
+    "system": "4b-verbal",
+    "threshold": 0.9,
+    "coverage": 0.6083333333333333,
+    "risk": 0.3698630136986301
+  },
+  {
+    "system": "4b-verbal",
+    "threshold": 0.65,
+    "coverage": 0.7083333333333334,
+    "risk": 0.4
+  },
+  {
+    "system": "4b-verbal",
+    "threshold": 0.4,
+    "coverage": 0.7333333333333333,
+    "risk": 0.42045454545454547
+  },
+  {
+    "system": "7b-verbal",
+    "threshold": 0.9,
+    "coverage": 0.5166666666666667,
+    "risk": 0.1774193548387097
+  },
+  {
+    "system": "7b-verbal",
+    "threshold": 0.4,
+    "coverage": 0.5333333333333333,
+    "risk": 0.171875
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "system": "3b-verbal",
+    "reference": "legacy",
+    "metric": "accuracy",
+    "delta": 0.15,
+    "low": 0.075,
+    "high": 0.23333333333333334,
+    "wins": 25,
+    "losses": 7,
+    "ties": 88
+  },
+  {
+    "system": "3b-verbal",
+    "reference": "legacy",
+    "metric": "grounded",
+    "delta": 0.13333333333333333,
+    "low": 0.06666666666666667,
+    "high": 0.2,
+    "wins": 19,
+    "losses": 3,
+    "ties": 98
+  },
+  {
+    "system": "4b-verbal",
+    "reference": "legacy",
+    "metric": "accuracy",
+    "delta": 0.225,
+    "low": 0.13333333333333333,
+    "high": 0.31666666666666665,
+    "wins": 43,
+    "losses": 16,
+    "ties": 61
+  },
+  {
+    "system": "4b-verbal",
+    "reference": "legacy",
+    "metric": "grounded",
+    "delta": 0.25,
+    "low": 0.175,
+    "high": 0.325,
+    "wins": 32,
+    "losses": 2,
+    "ties": 86
+  },
+  {
+    "system": "4b-verbal",
+    "reference": "3b-verbal",
+    "metric": "accuracy",
+    "delta": 0.075,
+    "low": -0.025,
+    "high": 0.175,
+    "wins": 28,
+    "losses": 19,
+    "ties": 73
+  },
+  {
+    "system": "4b-verbal",
+    "reference": "3b-verbal",
+    "metric": "grounded",
+    "delta": 0.11666666666666667,
+    "low": 0.041666666666666664,
+    "high": 0.19166666666666668,
+    "wins": 19,
+    "losses": 5,
+    "ties": 96
+  },
+  {
+    "system": "7b-verbal",
+    "reference": "legacy",
+    "metric": "accuracy",
+    "delta": 0.35,
+    "low": 0.26666666666666666,
+    "high": 0.43333333333333335,
+    "wins": 47,
+    "losses": 5,
+    "ties": 68
+  },
+  {
+    "system": "7b-verbal",
+    "reference": "legacy",
+    "metric": "grounded",
+    "delta": 0.225,
+    "low": 0.15,
+    "high": 0.3,
+    "wins": 29,
+    "losses": 2,
+    "ties": 89
+  },
+  {
+    "system": "7b-verbal",
+    "reference": "3b-verbal",
+    "metric": "accuracy",
+    "delta": 0.2,
+    "low": 0.10833333333333334,
+    "high": 0.2916666666666667,
+    "wins": 31,
+    "losses": 7,
+    "ties": 82
+  },
+  {
+    "system": "7b-verbal",
+    "reference": "3b-verbal",
+    "metric": "grounded",
+    "delta": 0.09166666666666666,
+    "low": 0.016666666666666666,
+    "high": 0.16666666666666666,
+    "wins": 18,
+    "losses": 7,
+    "ties": 95
+  },
+  {
+    "system": "legacy",
+    "reference": "3b-verbal",
+    "metric": "accuracy",
+    "delta": -0.15,
+    "low": -0.23333333333333334,
+    "high": -0.075,
+    "wins": 7,
+    "losses": 25,
+    "ties": 88
+  },
+  {
+    "system": "legacy",
+    "reference": "3b-verbal",
+    "metric": "grounded",
+    "delta": -0.13333333333333333,
+    "low": -0.2,
+    "high": -0.06666666666666667,
+    "wins": 3,
+    "losses": 19,
+    "ties": 98
+  },
+  {
+    "system": "abstain",
+    "reference": "legacy",
+    "metric": "accuracy",
+    "delta": -0.041666666666666664,
+    "low": -0.1,
+    "high": 0.016666666666666666,
+    "wins": 5,
+    "losses": 10,
+    "ties": 105
+  },
+  {
+    "system": "abstain",
+    "reference": "3b-verbal",
+    "metric": "accuracy",
+    "delta": -0.19166666666666668,
+    "low": -0.26666666666666666,
+    "high": -0.11666666666666667,
+    "wins": 8,
+    "losses": 31,
+    "ties": 81
+  },
+  {
+    "system": "majority_NEI",
+    "reference": "legacy",
+    "metric": "accuracy",
+    "delta": -0.041666666666666664,
+    "low": -0.1,
+    "high": 0.016666666666666666,
+    "wins": 5,
+    "losses": 10,
+    "ties": 105
+  },
+  {
+    "system": "majority_NEI",
+    "reference": "3b-verbal",
+    "metric": "accuracy",
+    "delta": -0.19166666666666668,
+    "low": -0.26666666666666666,
+    "high": -0.11666666666666667,
+    "wins": 8,
+    "losses": 31,
+    "ties": 81
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "scope": "Synthetic provider check outside the scored benchmark. First request includes loading the model. Second request reuses it through a different endpoint.",
+  "claim": "Alpha increases survival.",
+  "evidence": {
+    "7": "A randomized trial found alpha increased survival."
+  },
+  "measurements": [
+    {
+      "provider": "openai-local",
+      "seconds": 12.681992099969648
+    },
+    {
+      "provider": "ollama",
+      "seconds": 0.8572536999708973
+    }
+  ],
+  "both": {
+    "label": "SUPPORT",
+    "source": "7",
+    "reason": "Randomized trial shows alpha increases survival.",
+    "input_tokens": 151,
+    "output_tokens": 27
+  }
+}

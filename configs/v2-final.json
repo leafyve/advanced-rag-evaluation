@@ -1,0 +1,27 @@
+{
+  "method": "verbal",
+  "architecture": [
+    "verbal",
+    "window",
+    "hybrid"
+  ],
+  "models": [
+    "3b",
+    "4b",
+    "7b"
+  ],
+  "baseline": "legacy",
+  "primary": "4b",
+  "endpoint": "three_way_accuracy",
+  "secondary": "correct_and_grounded",
+  "fingerprints": {
+    "configs/experiment.json": "5315d7e6b89c5ef579e73505fc0dbf627215a7a21271b8c12da7c8452b8261ac",
+    "configs/v2.json": "21ef50a218271df91dceef41da73d9b3e64e1272c6ed700c8fcf500aa73607ee",
+    "configs/v2-split.json": "7b9649e1585569e5e4063a613a3d94978b79b3c902f42a77be347f4b384fa7d3",
+    "rag/v2/compact.py": "5b6f65b1f1a216e5e15c62c9f46043cb7826c027620fb85acda719c8b9b6317f",
+    "rag/v2/prompts.py": "c09377a86151737e3fb21d447c7b412471081c9a477f9a5de2149dbc9cb71c43",
+    "rag/v2/context.py": "4b17dea47b4ba3644c2c9a2dcba81cc72907f68f7c69874d096ad24fea58b15e",
+    "rag/v2/experiment.py": "11188a562326b427fb312aa33ba365edfef8ef8a6b5e6c815e73fac7bd715cfb",
+    "rag/v2/scoring.py": "9e07f1555a97b174408dab33caca925e0a80dc6b29f3257a3eb8558447896790"
+  }
+}

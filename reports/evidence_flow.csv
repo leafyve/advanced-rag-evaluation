@@ -1,0 +1,9 @@
+system,answerable,missing_paper,partial_only,complete,abstained_with_complete,unsupported_with_complete,grounded
+bm25,24,8,6,10,9,1,0
+dense,24,5,5,14,12,2,0
+hybrid,24,7,7,10,8,1,1
+rerank,24,5,8,11,9,2,0
+advanced,24,5,8,11,9,2,0
+filtered,24,13,3,8,4,1,3
+compressed,24,5,12,7,5,1,1
+full,24,13,6,5,2,0,3

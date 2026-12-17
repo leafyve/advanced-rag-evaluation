@@ -1,0 +1,2459 @@
+[
+  {
+    "system": "oracle",
+    "qid": "840",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "oracle",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "15663829"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 691,
+    "output_tokens": 42,
+    "ms": 6472.664299944881,
+    "decode_s": 3.097317,
+    "multi": false,
+    "category": "false_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence suggests a potential inverse association between BNP levels and T2D risk, not a direct increase in susceptibility.\" }"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "332",
+    "gold": "CONTRADICT",
+    "pred": "SUPPORT",
+    "mode": "oracle",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "29023309"
+    ],
+    "context": [
+      "29023309"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": true,
+    "citation_correct": false,
+    "grounded": false,
+    "input_tokens": 456,
+    "output_tokens": 56,
+    "ms": 6200.252900016494,
+    "decode_s": 5.38918,
+    "multi": false,
+    "category": "wrong_polarity",
+    "raw": [
+      "{ \"label\": \"SUPPORT\", \"source\": \"29023309\", \"reason\": \"SIV infection leads to depletion of TH17 cells, impairing mucosal barrier functions and increasing Salmonella Typhimurium dissemination.\" }"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "579",
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "mode": "oracle",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "34139429"
+    ],
+    "context": [
+      "34139429"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": true,
+    "citation_correct": true,
+    "grounded": true,
+    "input_tokens": 463,
+    "output_tokens": 53,
+    "ms": 6237.661499995738,
+    "decode_s": 5.390761,
+    "multi": false,
+    "category": "grounded",
+    "raw": [
+      "{ \"label\": \"CONTRADICT\", \"source\": \"34139429\", \"reason\": \"Carvedilol did not significantly improve clinical heart failure outcomes in children and adolescents with symptomatic systolic heart failure.\" }"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "526",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "oracle",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "3863543"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 421,
+    "output_tokens": 61,
+    "ms": 6374.183500010986,
+    "decode_s": 5.492954,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence discusses mitochondrial dysfunction, oxidative stress, and DNA damage responses in mesenchymal cells, but does not specifically mention the Sbds gene or its deletion in osterix-expressing MPCs.\" }"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "323",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "oracle",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "2014909"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 401,
+    "output_tokens": 37,
+    "ms": 3432.767699996475,
+    "decode_s": 2.742284,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence does not directly support or contradict the claim about deleting Raptor increasing G-CSF levels.\"}"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "1237",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "oracle",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "3654468"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 746,
+    "output_tokens": 44,
+    "ms": 5652.885999996215,
+    "decode_s": 3.237391,
+    "multi": false,
+    "category": "false_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence provided focuses on adverse events and glycemic control, but does not specifically mention cardiovascular adverse events for Semaglutide.\" }"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "335",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "oracle",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "1780819"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 538,
+    "output_tokens": 42,
+    "ms": 6251.590900006704,
+    "decode_s": 3.20999,
+    "multi": false,
+    "category": "false_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence discusses HAND2 methylation in endometrial cancer but does not provide information about deregulation of HAND2.\" }"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "361",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "oracle",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "38587347"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 446,
+    "output_tokens": 54,
+    "ms": 6568.812700046692,
+    "decode_s": 5.839754,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence discusses roles of chemokines and S1P in B cell migration but does not specifically mention oxysterol accumulation or its relation to B cell migration in follicular areas.\"}"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "617",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "oracle",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "18670"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 483,
+    "output_tokens": 17,
+    "ms": 8004.104999999981,
+    "decode_s": 3.418815,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "745",
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "mode": "oracle",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "11291348"
+    ],
+    "context": [
+      "11291348"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": true,
+    "citation_correct": true,
+    "grounded": true,
+    "input_tokens": 410,
+    "output_tokens": 67,
+    "ms": 7858.336100005545,
+    "decode_s": 3.846181,
+    "multi": false,
+    "category": "grounded",
+    "raw": [
+      "{ \"label\": \"CONTRADICT\", \"source\": \"11291348\", \"reason\": \"The evidence shows that MafA phosphorylation by GSK-3 increases its ubiquitination and degradation, contradicting the claim that MafA phosphorylation decreases its ubiquitination.\" }"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "86",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "oracle",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "22406695",
+      "7521113"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 477,
+    "output_tokens": 50,
+    "ms": 9504.343300010078,
+    "decode_s": 3.589182,
+    "multi": true,
+    "category": "false_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence suggests both embryonic origin and adult seeding of macrophages, but does not definitively state when adult tissue-resident macrophages are seeded.\" }"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "81",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "oracle",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "1797622"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 422,
+    "output_tokens": 17,
+    "ms": 3664.885599981062,
+    "decode_s": 0.381641,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "1235",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "oracle",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "17973161"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 497,
+    "output_tokens": 72,
+    "ms": 9945.760900038294,
+    "decode_s": 5.972179,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence describes the presence of brite/beige adipocytes, which are associated with a lean, metabolically healthy phenotype, and their ability to enhance systemic glucose tolerance. This does not directly support or contradict the claim about decreased energy expenditure potential in white adipose tissue.\" }"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "801",
+    "gold": "CONTRADICT",
+    "pred": "SUPPORT",
+    "mode": "oracle",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "22180793"
+    ],
+    "context": [
+      "22180793"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": true,
+    "citation_correct": false,
+    "grounded": false,
+    "input_tokens": 436,
+    "output_tokens": 48,
+    "ms": 6567.456999968272,
+    "decode_s": 3.420814,
+    "multi": false,
+    "category": "wrong_polarity",
+    "raw": [
+      "{ \"label\": \"SUPPORT\", \"source\": \"22180793\", \"reason\": \"Data indicates monoclonal antibodies against N-cadherin reduce castration resistance in prostate cancer models.\" }"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "559",
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "mode": "oracle",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "3475317"
+    ],
+    "context": [
+      "3475317"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": true,
+    "citation_correct": true,
+    "grounded": true,
+    "input_tokens": 373,
+    "output_tokens": 47,
+    "ms": 1970.3567000105977,
+    "decode_s": 1.467655,
+    "multi": false,
+    "category": "grounded",
+    "raw": [
+      "{\"label\": \"SUPPORT\", \"source\": \"3475317\", \"reason\": \"Granulomas have distinct pro-inflammatory environments in their centers, supporting the claim of geographically segregated immune responses.\"}"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "258",
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "mode": "oracle",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "22080671"
+    ],
+    "context": [
+      "22080671"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": true,
+    "citation_correct": true,
+    "grounded": true,
+    "input_tokens": 489,
+    "output_tokens": 50,
+    "ms": 1583.1018000026233,
+    "decode_s": 0.896751,
+    "multi": false,
+    "category": "grounded",
+    "raw": [
+      "{ \"label\": \"SUPPORT\", \"source\": \"22080671\", \"reason\": \"The study identifies KLF4 as a regulator of pro-inflammatory responses in SMCs, induced by cholesterol loading.\" }"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "78",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "oracle",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "5099266"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 457,
+    "output_tokens": 48,
+    "ms": 1841.459000017494,
+    "decode_s": 1.444446,
+    "multi": false,
+    "category": "false_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence does not directly support or contradict the claim about active caspase-11's role in regulating phagosome-lysosome fusion.\" }"
+    ]
+  },
+  {
+    "system": "oracle",
+    "qid": "333",
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "mode": "oracle",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "29023309"
+    ],
+    "context": [
+      "29023309"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": true,
+    "citation_correct": true,
+    "grounded": true,
+    "input_tokens": 456,
+    "output_tokens": 56,
+    "ms": 1974.8450000188313,
+    "decode_s": 1.699426,
+    "multi": false,
+    "category": "grounded",
+    "raw": [
+      "{ \"label\": \"SUPPORT\", \"source\": \"29023309\", \"reason\": \"SIV infection leads to depletion of TH17 cells, impairing mucosal barrier functions and increasing Salmonella Typhimurium dissemination.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "840",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 80,
+    "output_tokens": 27,
+    "ms": 1953.7695000180975,
+    "decode_s": 0.82029,
+    "multi": false,
+    "category": "closed_error",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"Insufficient evidence to support or contradict claim.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "332",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 110,
+    "output_tokens": 26,
+    "ms": 1599.1260999580845,
+    "decode_s": 0.771559,
+    "multi": false,
+    "category": "closed_error",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"Insufficient evidence in current knowledge base.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "579",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 88,
+    "output_tokens": 46,
+    "ms": 3113.179400039371,
+    "decode_s": 1.364387,
+    "multi": false,
+    "category": "closed_error",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\",\"reason\": \"Insufficient evidence to verify the claim. β-blockers may have benefits but specific outcomes for congenital heart defects are not well-documented.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "526",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 108,
+    "output_tokens": 25,
+    "ms": 1654.0590000222437,
+    "decode_s": 0.972682,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"Insufficient evidence provided for claim.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "323",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 79,
+    "output_tokens": 32,
+    "ms": 1519.785399956163,
+    "decode_s": 1.037164,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"No scientific evidence found linking Raptor deletion to G-CSF levels.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "1237",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 83,
+    "output_tokens": 27,
+    "ms": 2554.7361000208184,
+    "decode_s": 0.840928,
+    "multi": false,
+    "category": "closed_error",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"No reliable studies or data support this claim.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "335",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 89,
+    "output_tokens": 37,
+    "ms": 2112.7659999765456,
+    "decode_s": 1.497102,
+    "multi": false,
+    "category": "closed_error",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\",\"reason\": \"No reliable studies linking deregulation of HAND2 to endometrial carcinogenesis in mice found.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "361",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 101,
+    "output_tokens": 27,
+    "ms": 1473.323700018227,
+    "decode_s": 1.136625,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\",\"reason\": \"No reliable scientific evidence supports this claim. \" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "617",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 91,
+    "output_tokens": 45,
+    "ms": 1601.0514000081457,
+    "decode_s": 0.980124,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"Insufficient evidence provided for claim. Retrotransposon mobility and mutation rates are complex and not directly linked to tumorigenesis.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "745",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 81,
+    "output_tokens": 26,
+    "ms": 1524.3734000250697,
+    "decode_s": 1.034441,
+    "multi": false,
+    "category": "closed_error",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\",\"reason\": \"No direct evidence found in available sources.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "86",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 82,
+    "output_tokens": 28,
+    "ms": 1604.5512999990024,
+    "decode_s": 0.982596,
+    "multi": true,
+    "category": "closed_error",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"No evidence found; unsure if true or false.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "81",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 94,
+    "output_tokens": 26,
+    "ms": 1621.0683999815956,
+    "decode_s": 0.880153,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"No direct evidence found in available sources.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "1235",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 97,
+    "output_tokens": 31,
+    "ms": 1721.3366000214592,
+    "decode_s": 1.138769,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"Morphology change does not directly correlate to energy expenditure potential.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "801",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 87,
+    "output_tokens": 26,
+    "ms": 1822.3910999950022,
+    "decode_s": 1.062442,
+    "multi": false,
+    "category": "closed_error",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\",\"reason\": \"Insufficient evidence to verify the claim.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "559",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 81,
+    "output_tokens": 41,
+    "ms": 2322.767000005115,
+    "decode_s": 1.274932,
+    "multi": false,
+    "category": "closed_error",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\",\"reason\": \"Insufficient evidence provided for claim. Immune responses are not geographically segregated but rather functionally compartmentalized.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "258",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 93,
+    "output_tokens": 42,
+    "ms": 2067.8694999660365,
+    "decode_s": 1.283136,
+    "multi": false,
+    "category": "closed_error",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\",\"reason\": \"Insufficient evidence to verify claim. No specific studies found on cholesterol loading and KLF4 expression in VSMCs.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "78",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 88,
+    "output_tokens": 26,
+    "ms": 1820.5579999485053,
+    "decode_s": 0.915559,
+    "multi": false,
+    "category": "closed_error",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\",\"reason\": \"No peer-reviewed studies support this claim.\" }"
+    ]
+  },
+  {
+    "system": "closed",
+    "qid": "333",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "closed",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": null,
+    "input_tokens": 110,
+    "output_tokens": 26,
+    "ms": 1616.8531000148505,
+    "decode_s": 0.998672,
+    "multi": false,
+    "category": "closed_error",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"Insufficient evidence in the provided data.\" }"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "840",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "4983"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 431,
+    "output_tokens": 17,
+    "ms": 586.0906000016257,
+    "decode_s": 0.339814,
+    "multi": false,
+    "category": "retrieval",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "332",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "7912"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 371,
+    "output_tokens": 17,
+    "ms": 1017.2550000133924,
+    "decode_s": 0.35379,
+    "multi": false,
+    "category": "retrieval",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "579",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "4983"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 439,
+    "output_tokens": 17,
+    "ms": 746.2576000252739,
+    "decode_s": 0.344024,
+    "multi": false,
+    "category": "retrieval",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "526",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "4983"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 459,
+    "output_tokens": 17,
+    "ms": 565.394000033848,
+    "decode_s": 0.344412,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "323",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "4983"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 430,
+    "output_tokens": 17,
+    "ms": 590.5902000376955,
+    "decode_s": 0.336552,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "1237",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "4983"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 434,
+    "output_tokens": 17,
+    "ms": 1289.3725000321865,
+    "decode_s": 0.327267,
+    "multi": false,
+    "category": "retrieval",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "335",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "4983"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 440,
+    "output_tokens": 17,
+    "ms": 790.1667000260204,
+    "decode_s": 0.531477,
+    "multi": false,
+    "category": "retrieval",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "361",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "7912"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 362,
+    "output_tokens": 17,
+    "ms": 889.2933999886736,
+    "decode_s": 0.334975,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "617",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "5836"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 524,
+    "output_tokens": 17,
+    "ms": 706.6994000342675,
+    "decode_s": 0.354674,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "745",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "4983"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 432,
+    "output_tokens": 17,
+    "ms": 725.0141000258736,
+    "decode_s": 0.357231,
+    "multi": false,
+    "category": "retrieval",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "86",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "5836"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 515,
+    "output_tokens": 17,
+    "ms": 860.1817999733612,
+    "decode_s": 0.567987,
+    "multi": true,
+    "category": "retrieval",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "81",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "5836"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 527,
+    "output_tokens": 17,
+    "ms": 834.2823999701068,
+    "decode_s": 0.570723,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "1235",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "5836"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 530,
+    "output_tokens": 17,
+    "ms": 824.4840000406839,
+    "decode_s": 0.481699,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "801",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "7912"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 348,
+    "output_tokens": 17,
+    "ms": 752.6768000097945,
+    "decode_s": 0.502104,
+    "multi": false,
+    "category": "retrieval",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "559",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "4983"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 432,
+    "output_tokens": 17,
+    "ms": 1062.3778000008315,
+    "decode_s": 0.656437,
+    "multi": false,
+    "category": "retrieval",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "258",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "4983"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 444,
+    "output_tokens": 17,
+    "ms": 1843.338800012134,
+    "decode_s": 0.490974,
+    "multi": false,
+    "category": "retrieval",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "78",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "4983"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 439,
+    "output_tokens": 17,
+    "ms": 1826.0617000050843,
+    "decode_s": 0.50518,
+    "multi": false,
+    "category": "retrieval",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "irrelevant",
+    "qid": "333",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "irrelevant",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "7912"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 371,
+    "output_tokens": 17,
+    "ms": 1281.3283000141382,
+    "decode_s": 0.489663,
+    "multi": false,
+    "category": "retrieval",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "840",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "incomplete",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "15663829"
+    ],
+    "has_paper": true,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 591,
+    "output_tokens": 34,
+    "ms": 1928.9930000086315,
+    "decode_s": 0.60348,
+    "multi": false,
+    "category": "selection",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence suggests no clear association between Natriuretic peptides and diabetes risk.\" }"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "332",
+    "gold": "CONTRADICT",
+    "pred": "SUPPORT",
+    "mode": "incomplete",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "29023309"
+    ],
+    "context": [
+      "29023309"
+    ],
+    "has_paper": true,
+    "complete_context": false,
+    "citation_valid": true,
+    "citation_correct": false,
+    "grounded": false,
+    "input_tokens": 351,
+    "output_tokens": 50,
+    "ms": 1363.8653000234626,
+    "decode_s": 0.878137,
+    "multi": false,
+    "category": "selection",
+    "raw": [
+      "{\"label\": \"SUPPORT\", \"source\": \"29023309\", \"reason\": \"SIV infection impairs the IL-17 axis, which is important for preventing systemic microbial dissemination from the gut.\"}"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "579",
+    "gold": "CONTRADICT",
+    "pred": "SUPPORT",
+    "mode": "incomplete",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "34139429"
+    ],
+    "context": [
+      "34139429"
+    ],
+    "has_paper": true,
+    "complete_context": false,
+    "citation_valid": true,
+    "citation_correct": false,
+    "grounded": false,
+    "input_tokens": 461,
+    "output_tokens": 47,
+    "ms": 2158.091399993282,
+    "decode_s": 0.802223,
+    "multi": false,
+    "category": "selection",
+    "raw": [
+      "{ \"label\": \"SUPPORT\", \"source\": \"34139429\", \"reason\": \"β-blockers reduced the odds of worsened heart failure outcomes in children with systolic heart failure.\" }"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "526",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "incomplete",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "3863543"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 421,
+    "output_tokens": 61,
+    "ms": 1685.1484999642707,
+    "decode_s": 1.078465,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence discusses mitochondrial dysfunction, oxidative stress, and DNA damage responses in mesenchymal cells, but does not specifically mention the Sbds gene or its deletion in osterix-expressing MPCs.\" }"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "323",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "incomplete",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "2014909"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 401,
+    "output_tokens": 37,
+    "ms": 1932.6864999602549,
+    "decode_s": 0.654696,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence does not directly support or contradict the claim about deleting Raptor increasing G-CSF levels.\"}"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "1237",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "incomplete",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "3654468"
+    ],
+    "has_paper": true,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 697,
+    "output_tokens": 17,
+    "ms": 879.8068000469357,
+    "decode_s": 0.33748,
+    "multi": false,
+    "category": "selection",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "335",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "incomplete",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "1780819"
+    ],
+    "has_paper": true,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 517,
+    "output_tokens": 36,
+    "ms": 1978.653599973768,
+    "decode_s": 0.666725,
+    "multi": false,
+    "category": "selection",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence focuses on HAND2 methylation in endometrial cancer, not deregulation.\" }"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "361",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "incomplete",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "38587347"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 446,
+    "output_tokens": 54,
+    "ms": 1392.944700026419,
+    "decode_s": 0.966278,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence discusses roles of chemokines and S1P in B cell migration but does not specifically mention oxysterol accumulation or its relation to B cell migration in follicular areas.\"}"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "617",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "incomplete",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "18670"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 483,
+    "output_tokens": 17,
+    "ms": 1670.454500010237,
+    "decode_s": 0.328491,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "745",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "incomplete",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "11291348"
+    ],
+    "has_paper": true,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 367,
+    "output_tokens": 48,
+    "ms": 1318.073700007517,
+    "decode_s": 0.867759,
+    "multi": false,
+    "category": "selection",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence provided discusses MafA phosphorylation increasing transcriptional activity and oncogenic activity, but does not directly address whether it decreases ubiquitination.\" }"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "86",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "incomplete",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "22406695",
+      "7521113"
+    ],
+    "has_paper": true,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 472,
+    "output_tokens": 36,
+    "ms": 1734.3787000281736,
+    "decode_s": 0.663273,
+    "multi": true,
+    "category": "selection",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence does not provide clear information about the origin of adult tissue-resident macrophages.\"}"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "81",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "incomplete",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "1797622"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 422,
+    "output_tokens": 17,
+    "ms": 885.0322000216693,
+    "decode_s": 0.368009,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "1235",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "incomplete",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "17973161"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 497,
+    "output_tokens": 72,
+    "ms": 1637.5928999623284,
+    "decode_s": 1.287282,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence describes the presence of brite/beige adipocytes, which are associated with a lean, metabolically healthy phenotype, and their ability to enhance systemic glucose tolerance. This does not directly support or contradict the claim about decreased energy expenditure potential in white adipose tissue.\" }"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "801",
+    "gold": "CONTRADICT",
+    "pred": "SUPPORT",
+    "mode": "incomplete",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "22180793"
+    ],
+    "context": [
+      "22180793"
+    ],
+    "has_paper": true,
+    "complete_context": false,
+    "citation_valid": true,
+    "citation_correct": false,
+    "grounded": false,
+    "input_tokens": 381,
+    "output_tokens": 50,
+    "ms": 1334.850399987772,
+    "decode_s": 0.894186,
+    "multi": false,
+    "category": "selection",
+    "raw": [
+      "{\"label\": \"SUPPORT\", \"source\": \"22180793\", \"reason\": \"Monoclonal antibodies against N-cadherin reduced prostate cancer proliferation and metastasis in vitro and in vivo.\"}"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "559",
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "mode": "incomplete",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "3475317"
+    ],
+    "context": [
+      "3475317"
+    ],
+    "has_paper": true,
+    "complete_context": false,
+    "citation_valid": true,
+    "citation_correct": true,
+    "grounded": false,
+    "input_tokens": 357,
+    "output_tokens": 53,
+    "ms": 1292.5786999985576,
+    "decode_s": 0.911283,
+    "multi": false,
+    "category": "selection",
+    "raw": [
+      "{\"label\": \"SUPPORT\", \"source\": \"3475317\", \"reason\": \"The study found that granulomas have distinct molecular signatures in their centers and surrounding tissue, supporting the idea of geographically segregated immune responses.\"}"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "258",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "incomplete",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "22080671"
+    ],
+    "has_paper": true,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 386,
+    "output_tokens": 49,
+    "ms": 1191.1940000136383,
+    "decode_s": 0.868361,
+    "multi": false,
+    "category": "selection",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence discusses SMCs and macrophages but does not directly support or contradict the claim about cholesterol loading and KLF4 expression in VSMCs.\"}"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "78",
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "mode": "incomplete",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "5099266"
+    ],
+    "context": [
+      "5099266"
+    ],
+    "has_paper": true,
+    "complete_context": false,
+    "citation_valid": true,
+    "citation_correct": true,
+    "grounded": false,
+    "input_tokens": 412,
+    "output_tokens": 57,
+    "ms": 1297.7526999893598,
+    "decode_s": 0.948109,
+    "multi": false,
+    "category": "selection",
+    "raw": [
+      "{\"label\": \"SUPPORT\", \"source\": \"5099266\", \"reason\": \"The evidence shows caspase-11 is required for restricting L. pneumophila infection, indicating its role in phagosome-lysosome fusion.\"}"
+    ]
+  },
+  {
+    "system": "incomplete",
+    "qid": "333",
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "mode": "incomplete",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "29023309"
+    ],
+    "context": [
+      "29023309"
+    ],
+    "has_paper": true,
+    "complete_context": false,
+    "citation_valid": true,
+    "citation_correct": true,
+    "grounded": false,
+    "input_tokens": 351,
+    "output_tokens": 52,
+    "ms": 1206.656700000167,
+    "decode_s": 0.875612,
+    "multi": false,
+    "category": "selection",
+    "raw": [
+      "{\"label\": \"SUPPORT\", \"source\": \"29023309\", \"reason\": \"SIV infection impairs the IL-17 axis, leading to increased systemic dissemination of Salmonella Typhimurium.\"}"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "840",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "direct",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "15663829",
+      "68317730",
+      "3912660"
+    ],
+    "has_paper": true,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 531,
+    "output_tokens": 17,
+    "ms": 1179.217399971094,
+    "decode_s": 0.630736,
+    "multi": false,
+    "category": "selection",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "332",
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "mode": "direct",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "29023309"
+    ],
+    "context": [
+      "29023309",
+      "8300657"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": true,
+    "citation_correct": true,
+    "grounded": true,
+    "input_tokens": 543,
+    "output_tokens": 54,
+    "ms": 2637.791000015568,
+    "decode_s": 2.130672999,
+    "multi": false,
+    "category": "grounded",
+    "raw": [
+      "{\"label\": \"CONTRADICT\", \"source\": \"29023309\", \"reason\": \"SIV infection leads to depletion of TH17 cells, impairing mucosal barrier to Salmonella Typhimurium.\"}"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "579",
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "mode": "direct",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "34139429"
+    ],
+    "context": [
+      "34139429",
+      "24408040",
+      "24586989"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": true,
+    "citation_correct": true,
+    "grounded": true,
+    "input_tokens": 462,
+    "output_tokens": 53,
+    "ms": 1861.2400999991223,
+    "decode_s": 1.199007,
+    "multi": false,
+    "category": "grounded",
+    "raw": [
+      "{ \"label\": \"CONTRADICT\", \"source\": \"34139429\", \"reason\": \"Carvedilol did not significantly improve clinical heart failure outcomes in children and adolescents with symptomatic systolic heart failure.\" }"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "526",
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "mode": "direct",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "1617327"
+    ],
+    "context": [
+      "1617327",
+      "3863543"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": true,
+    "citation_correct": false,
+    "grounded": false,
+    "input_tokens": 560,
+    "output_tokens": 58,
+    "ms": 2731.7853999556974,
+    "decode_s": 1.508161,
+    "multi": false,
+    "category": "false_assertion",
+    "raw": [
+      "{ \"label\": \"CONTRADICT\", \"source\": \"1617327\", \"reason\": \"The evidence suggests that Sbds deletion in osteoprogenitors leads to haematopoiesis disruption, but does not specifically mention oxidative stress.\" }"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "323",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "direct",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "2014909",
+      "4658268",
+      "19510470"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 450,
+    "output_tokens": 17,
+    "ms": 1740.5653000460006,
+    "decode_s": 0.690827,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "1237",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "direct",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "3654468",
+      "38630735"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 656,
+    "output_tokens": 47,
+    "ms": 2095.374200027436,
+    "decode_s": 1.368144,
+    "multi": false,
+    "category": "false_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The provided evidence does not contain any specific information about adverse events related to Semaglutide, focusing instead on cardiovascular events in a different context.\" }"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "335",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "direct",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "1780819"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 538,
+    "output_tokens": 45,
+    "ms": 1978.5632000421174,
+    "decode_s": 1.358094,
+    "multi": false,
+    "category": "false_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence discusses HAND2 methylation in endometrial cancer but does not directly support or contradict deregulation of HAND2 in carcinogenesis.\"}"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "361",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "direct",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "38587347",
+      "15488881"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 496,
+    "output_tokens": 17,
+    "ms": 2764.756300020963,
+    "decode_s": 0.573862,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "617",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "direct",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "17911973",
+      "8892905"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 545,
+    "output_tokens": 81,
+    "ms": 3382.293500006199,
+    "decode_s": 2.362758,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The provided evidence does not directly support or contradict the claim about increased mobility of retrotransposons being associated with mutation and higher tumorigenesis rates. The evidence discusses mutations in Aβ42 and amyloid plaques in Alzheimer's disease, but does not relate to retrotransposons or their mobility.\" }"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "745",
+    "gold": "CONTRADICT",
+    "pred": "NEI",
+    "mode": "direct",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "11291348",
+      "6422576",
+      "12225214"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 435,
+    "output_tokens": 71,
+    "ms": 3331.0525999986567,
+    "decode_s": 1.763963,
+    "multi": false,
+    "category": "false_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence provided does not directly support or contradict the claim about MafA phosphorylation decreasing its ubiquitination. It discusses ubiquitination and deubiquitination but does not provide specific information about MafA's phosphorylation and ubiquitination status.\" }"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "86",
+    "gold": "SUPPORT",
+    "pred": "CONTRADICT",
+    "mode": "direct",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "7521113"
+    ],
+    "context": [
+      "12827098",
+      "7521113",
+      "22406695"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": true,
+    "citation_correct": false,
+    "grounded": false,
+    "input_tokens": 470,
+    "output_tokens": 50,
+    "ms": 2947.0197000191547,
+    "decode_s": 1.79806,
+    "multi": true,
+    "category": "wrong_polarity",
+    "raw": [
+      "{ \"label\": \"CONTRADICT\", \"source\": \"7521113\", \"reason\": \"Major tissue-resident macrophage populations are established prior to birth and maintain themselves independently of blood monocytes.\" }"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "81",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "direct",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "38919140",
+      "16964262"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 512,
+    "output_tokens": 17,
+    "ms": 1999.7368999756873,
+    "decode_s": 0.613108,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"\"}"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "1235",
+    "gold": "NEI",
+    "pred": "NEI",
+    "mode": "direct",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "14865329",
+      "29381091",
+      "17973161"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 431,
+    "output_tokens": 89,
+    "ms": 2903.3435999881476,
+    "decode_s": 1.616601,
+    "multi": false,
+    "category": "correct_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence provided discusses the existence of 'brite' or 'beige' adipocytes, which are a form of white adipose tissue that can acquire a brown-like phenotype under certain conditions. This does not directly support or contradict the claim about the morphology change from large white adipocytes to small brown adipocytes being a sign of decreased energy expenditure potential.\" }"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "801",
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "mode": "direct",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "22180793"
+    ],
+    "context": [
+      "22180793",
+      "17188921"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": true,
+    "citation_correct": true,
+    "grounded": true,
+    "input_tokens": 434,
+    "output_tokens": 52,
+    "ms": 2802.8731000376865,
+    "decode_s": 1.107598,
+    "multi": false,
+    "category": "grounded",
+    "raw": [
+      "{ \"label\": \"CONTRADICT\", \"source\": \"22180793\", \"reason\": \"Monoclonal antibodies against N-cadherin do not encourage castration resistance, but rather delay it.\" }"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "559",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "direct",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "4928282",
+      "9977329"
+    ],
+    "has_paper": false,
+    "complete_context": false,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 462,
+    "output_tokens": 59,
+    "ms": 2395.5659000203013,
+    "decode_s": 1.404338,
+    "multi": false,
+    "category": "retrieval",
+    "raw": [
+      "{\"label\": \"NEI\", \"source\": \"\", \"reason\": \"The provided evidence does not directly support or contradict the claim about immune responses being geographically segregated. The evidence discusses immune responses and cytokine communication but does not provide specific information about the geographical segregation of immune responses.\"}"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "258",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "direct",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "22080671",
+      "29509926"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 530,
+    "output_tokens": 81,
+    "ms": 3016.9285999727435,
+    "decode_s": 1.596992,
+    "multi": false,
+    "category": "false_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The provided evidence does not directly support or contradict the claim about cholesterol loading inducing KLF4 expression in VSMCs leading to pro-inflammatory cytokine expression. The evidence focuses on cholesterol effects on macrophages and SMCs, but does not specifically address VSMCs or KLF4 expression in this context.\" }"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "78",
+    "gold": "SUPPORT",
+    "pred": "NEI",
+    "mode": "direct",
+    "status": "model_abstained",
+    "confidence": null,
+    "references": [],
+    "context": [
+      "5099266",
+      "38043606"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": null,
+    "citation_correct": null,
+    "grounded": false,
+    "input_tokens": 472,
+    "output_tokens": 48,
+    "ms": 2617.3768999869935,
+    "decode_s": 1.324795,
+    "multi": false,
+    "category": "false_abstention",
+    "raw": [
+      "{ \"label\": \"NEI\", \"source\": \"\", \"reason\": \"The evidence does not directly support or contradict the claim about active caspase-11's role in regulating phagosome-lysosome fusion.\" }"
+    ]
+  },
+  {
+    "system": "direct",
+    "qid": "333",
+    "gold": "SUPPORT",
+    "pred": "CONTRADICT",
+    "mode": "direct",
+    "status": "answered",
+    "confidence": null,
+    "references": [
+      "29023309"
+    ],
+    "context": [
+      "29023309",
+      "8300657"
+    ],
+    "has_paper": true,
+    "complete_context": true,
+    "citation_valid": true,
+    "citation_correct": false,
+    "grounded": false,
+    "input_tokens": 543,
+    "output_tokens": 55,
+    "ms": 3446.3718000333756,
+    "decode_s": 1.581784,
+    "multi": false,
+    "category": "wrong_polarity",
+    "raw": [
+      "{ \"label\": \"CONTRADICT\", \"source\": \"29023309\", \"reason\": \"SIV infection leads to depletion of TH17 cells, impairing mucosal barrier to S. typhimurium.\" }"
+    ]
+  }
+]

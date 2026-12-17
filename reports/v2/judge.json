@@ -1,0 +1,434 @@
+[
+  {
+    "review_id": 1,
+    "qid": "382",
+    "model": "3b",
+    "references": [
+      "15521377:5"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": false\n}",
+      "input": 176,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.415738,
+      "ms": 5014.823200006504
+    },
+    "supported": false
+  },
+  {
+    "review_id": 2,
+    "qid": "341",
+    "model": "3b",
+    "references": [
+      "7098463:9"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": false\n}",
+      "input": 174,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.39191,
+      "ms": 490.1317000039853
+    },
+    "supported": false
+  },
+  {
+    "review_id": 3,
+    "qid": "940",
+    "model": "3b",
+    "references": [
+      "12258338:14"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": true,\n  \"sufficient\": true\n}",
+      "input": 167,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.406343,
+      "ms": 505.2750000031665
+    },
+    "supported": null
+  },
+  {
+    "review_id": 4,
+    "qid": "152",
+    "model": "3b",
+    "references": [
+      "15488881:2"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": false\n}",
+      "input": 195,
+      "output": 24,
+      "stop": "stop",
+      "decode_s": 0.607498,
+      "ms": 717.4139000126161
+    },
+    "supported": false
+  },
+  {
+    "review_id": 5,
+    "qid": "952",
+    "model": "3b",
+    "references": [
+      "3355397:12"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\"direction\": false, \"entity\": false, \"sufficient\": true}",
+      "input": 222,
+      "output": 17,
+      "stop": "stop",
+      "decode_s": 0.386821,
+      "ms": 519.5046999724582
+    },
+    "supported": null
+  },
+  {
+    "review_id": 6,
+    "qid": "1261",
+    "model": "3b",
+    "references": [
+      "13023410:5"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": false\n}",
+      "input": 187,
+      "output": 24,
+      "stop": "stop",
+      "decode_s": 0.572683,
+      "ms": 686.9259999948554
+    },
+    "supported": false
+  },
+  {
+    "review_id": 7,
+    "qid": "1003",
+    "model": "3b",
+    "references": [
+      "14332945:6"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": false\n}",
+      "input": 148,
+      "output": 24,
+      "stop": "stop",
+      "decode_s": 0.558791,
+      "ms": 663.9947000076063
+    },
+    "supported": false
+  },
+  {
+    "review_id": 8,
+    "qid": "220",
+    "model": "3b",
+    "references": [
+      "19205437:5"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": true,\n  \"entity\": true,\n  \"sufficient\": true\n}",
+      "input": 155,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.479844,
+      "ms": 550.6853999686427
+    },
+    "supported": true
+  },
+  {
+    "review_id": 9,
+    "qid": "4",
+    "model": "4b",
+    "references": [
+      "10958594:5"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": false\n}",
+      "input": 162,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.491104,
+      "ms": 571.3031999766827
+    },
+    "supported": false
+  },
+  {
+    "review_id": 10,
+    "qid": "1170",
+    "model": "4b",
+    "references": [
+      "18956141:4"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": false\n}",
+      "input": 195,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.48774,
+      "ms": 575.0587999937125
+    },
+    "supported": false
+  },
+  {
+    "review_id": 11,
+    "qid": "448",
+    "model": "4b",
+    "references": [
+      "22703082:0"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": true,\n  \"entity\": true,\n  \"sufficient\": true\n}",
+      "input": 158,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.492949,
+      "ms": 593.8311999780126
+    },
+    "supported": true
+  },
+  {
+    "review_id": 12,
+    "qid": "341",
+    "model": "4b",
+    "references": [
+      "7098463:9"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": true\n}",
+      "input": 176,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.487128,
+      "ms": 593.7627999810502
+    },
+    "supported": null
+  },
+  {
+    "review_id": 13,
+    "qid": "1065",
+    "model": "4b",
+    "references": [
+      "20418809:1"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": true,\n  \"entity\": true,\n  \"sufficient\": false\n}",
+      "input": 186,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.485589,
+      "ms": 583.9989999658428
+    },
+    "supported": false
+  },
+  {
+    "review_id": 14,
+    "qid": "317",
+    "model": "4b",
+    "references": [
+      "4506414:9"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": false\n}",
+      "input": 194,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.493763,
+      "ms": 597.3671000101604
+    },
+    "supported": false
+  },
+  {
+    "review_id": 15,
+    "qid": "1325",
+    "model": "4b",
+    "references": [
+      "10207180:7"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": false\n}",
+      "input": 177,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.481127,
+      "ms": 611.8828000035137
+    },
+    "supported": false
+  },
+  {
+    "review_id": 16,
+    "qid": "98",
+    "model": "4b",
+    "references": [
+      "6540064:16"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": false\n}",
+      "input": 161,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.502299,
+      "ms": 624.8278999701142
+    },
+    "supported": false
+  },
+  {
+    "review_id": 17,
+    "qid": "1037",
+    "model": "7b",
+    "references": [
+      "16287725:3"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": true,\n  \"entity\": false,\n  \"sufficient\": false\n}",
+      "input": 179,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.493759,
+      "ms": 586.4124000072479
+    },
+    "supported": false
+  },
+  {
+    "review_id": 18,
+    "qid": "256",
+    "model": "7b",
+    "references": [
+      "5850219:13"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\"direction\": false, \"entity\": false, \"sufficient\": false}",
+      "input": 213,
+      "output": 17,
+      "stop": "stop",
+      "decode_s": 0.389582,
+      "ms": 518.0239999899641
+    },
+    "supported": false
+  },
+  {
+    "review_id": 19,
+    "qid": "1171",
+    "model": "7b",
+    "references": [
+      "18956141:3"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": false\n}",
+      "input": 209,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.499766,
+      "ms": 643.6167000210844
+    },
+    "supported": false
+  },
+  {
+    "review_id": 20,
+    "qid": "447",
+    "model": "7b",
+    "references": [
+      "22703082:0"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": true\n}",
+      "input": 160,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.492184,
+      "ms": 618.4848999837413
+    },
+    "supported": null
+  },
+  {
+    "review_id": 21,
+    "qid": "1106",
+    "model": "7b",
+    "references": [
+      "6710713:7"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": false\n}",
+      "input": 178,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.488461,
+      "ms": 576.8115999526344
+    },
+    "supported": false
+  },
+  {
+    "review_id": 22,
+    "qid": "1170",
+    "model": "7b",
+    "references": [
+      "18956141:3"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": false,\n  \"entity\": false,\n  \"sufficient\": false\n}",
+      "input": 210,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.498279,
+      "ms": 617.1731000067666
+    },
+    "supported": false
+  },
+  {
+    "review_id": 23,
+    "qid": "854",
+    "model": "7b",
+    "references": [
+      "12206390:5"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": true,\n  \"entity\": true,\n  \"sufficient\": false\n}",
+      "input": 196,
+      "output": 24,
+      "stop": "stop",
+      "decode_s": 0.569173,
+      "ms": 686.9228999712504
+    },
+    "supported": false
+  },
+  {
+    "review_id": 24,
+    "qid": "120",
+    "model": "7b",
+    "references": [
+      "14606752:8"
+    ],
+    "judge": "4b",
+    "raw": {
+      "content": "{\n  \"direction\": true,\n  \"entity\": true,\n  \"sufficient\": false\n}",
+      "input": 242,
+      "output": 22,
+      "stop": "stop",
+      "decode_s": 0.511193,
+      "ms": 653.4908000030555
+    },
+    "supported": false
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "primary": "verified",
+  "reference": "baseline",
+  "endpoint": "groundedness",
+  "secondary": ["unsupported_rate", "false_assertions", "yield", "coverage", "accuracy"],
+  "model": "7b",
+  "min_score": 0.03,
+  "pair_min": 0.70,
+  "opposition": 0.90,
+  "nli_revision": "fa2804872c3b4bd748f38c0185cc85775361e735",
+  "seed": 3107,
+  "resamples": 5000
+}

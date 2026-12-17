@@ -1,0 +1,191 @@
+[
+  {
+    "arm": "baseline",
+    "threshold": 0.03,
+    "accuracy": 0.725,
+    "groundedness": 0.5,
+    "coverage": 0.5333333333333333,
+    "grounded": 32,
+    "unsupported": 32
+  },
+  {
+    "arm": "pair",
+    "threshold": 0.03,
+    "accuracy": 0.725,
+    "groundedness": 0.5625,
+    "coverage": 0.5333333333333333,
+    "grounded": 36,
+    "unsupported": 28
+  },
+  {
+    "arm": "gate",
+    "threshold": 0.01,
+    "accuracy": 0.65,
+    "groundedness": 0.5909090909090909,
+    "coverage": 0.36666666666666664,
+    "grounded": 26,
+    "unsupported": 18
+  },
+  {
+    "arm": "gate",
+    "threshold": 0.03,
+    "accuracy": 0.625,
+    "groundedness": 0.6,
+    "coverage": 0.3333333333333333,
+    "grounded": 24,
+    "unsupported": 16
+  },
+  {
+    "arm": "gate",
+    "threshold": 0.05,
+    "accuracy": 0.6083333333333333,
+    "groundedness": 0.6052631578947368,
+    "coverage": 0.31666666666666665,
+    "grounded": 23,
+    "unsupported": 15
+  },
+  {
+    "arm": "gate",
+    "threshold": 0.08,
+    "accuracy": 0.6,
+    "groundedness": 0.5945945945945946,
+    "coverage": 0.30833333333333335,
+    "grounded": 22,
+    "unsupported": 15
+  },
+  {
+    "arm": "gate",
+    "threshold": 0.1,
+    "accuracy": 0.6,
+    "groundedness": 0.5945945945945946,
+    "coverage": 0.30833333333333335,
+    "grounded": 22,
+    "unsupported": 15
+  },
+  {
+    "arm": "gate",
+    "threshold": 0.3,
+    "accuracy": 0.5583333333333333,
+    "groundedness": 0.6129032258064516,
+    "coverage": 0.25833333333333336,
+    "grounded": 19,
+    "unsupported": 12
+  },
+  {
+    "arm": "gate",
+    "threshold": 0.5,
+    "accuracy": 0.5416666666666666,
+    "groundedness": 0.6206896551724138,
+    "coverage": 0.24166666666666667,
+    "grounded": 18,
+    "unsupported": 11
+  },
+  {
+    "arm": "gate",
+    "threshold": 0.7,
+    "accuracy": 0.5166666666666667,
+    "groundedness": 0.6538461538461539,
+    "coverage": 0.21666666666666667,
+    "grounded": 17,
+    "unsupported": 9
+  },
+  {
+    "arm": "gate",
+    "threshold": 0.9,
+    "accuracy": 0.5083333333333333,
+    "groundedness": 0.6956521739130435,
+    "coverage": 0.19166666666666668,
+    "grounded": 16,
+    "unsupported": 7
+  },
+  {
+    "arm": "corroborated",
+    "threshold": 0.03,
+    "accuracy": 0.6916666666666667,
+    "groundedness": 0.6666666666666666,
+    "coverage": 0.4,
+    "grounded": 32,
+    "unsupported": 16
+  },
+  {
+    "arm": "verified",
+    "threshold": 0.01,
+    "accuracy": 0.6916666666666667,
+    "groundedness": 0.6530612244897959,
+    "coverage": 0.4083333333333333,
+    "grounded": 32,
+    "unsupported": 17
+  },
+  {
+    "arm": "verified",
+    "threshold": 0.03,
+    "accuracy": 0.6916666666666667,
+    "groundedness": 0.6666666666666666,
+    "coverage": 0.4,
+    "grounded": 32,
+    "unsupported": 16
+  },
+  {
+    "arm": "verified",
+    "threshold": 0.05,
+    "accuracy": 0.675,
+    "groundedness": 0.6739130434782609,
+    "coverage": 0.38333333333333336,
+    "grounded": 31,
+    "unsupported": 15
+  },
+  {
+    "arm": "verified",
+    "threshold": 0.08,
+    "accuracy": 0.675,
+    "groundedness": 0.6739130434782609,
+    "coverage": 0.38333333333333336,
+    "grounded": 31,
+    "unsupported": 15
+  },
+  {
+    "arm": "verified",
+    "threshold": 0.1,
+    "accuracy": 0.675,
+    "groundedness": 0.6739130434782609,
+    "coverage": 0.38333333333333336,
+    "grounded": 31,
+    "unsupported": 15
+  },
+  {
+    "arm": "verified",
+    "threshold": 0.3,
+    "accuracy": 0.6416666666666667,
+    "groundedness": 0.6904761904761905,
+    "coverage": 0.35,
+    "grounded": 29,
+    "unsupported": 13
+  },
+  {
+    "arm": "verified",
+    "threshold": 0.5,
+    "accuracy": 0.6333333333333333,
+    "groundedness": 0.6829268292682927,
+    "coverage": 0.3416666666666667,
+    "grounded": 28,
+    "unsupported": 13
+  },
+  {
+    "arm": "verified",
+    "threshold": 0.7,
+    "accuracy": 0.625,
+    "groundedness": 0.7,
+    "coverage": 0.3333333333333333,
+    "grounded": 28,
+    "unsupported": 12
+  },
+  {
+    "arm": "verified",
+    "threshold": 0.9,
+    "accuracy": 0.6083333333333333,
+    "groundedness": 0.7428571428571429,
+    "coverage": 0.2916666666666667,
+    "grounded": 26,
+    "unsupported": 9
+  }
+]

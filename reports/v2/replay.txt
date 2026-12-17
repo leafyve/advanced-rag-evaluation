@@ -1,0 +1,7 @@
+Legacy fallback accuracy 0.39166666666666666
+Sensitivity 3b {'metric': 'accuracy', 'delta': 0.13333333333333333, 'low': 0.058333333333333334, 'high': 0.20833333333333334, 'wins': 23, 'losses': 7, 'ties': 90}
+Sensitivity 4b {'metric': 'accuracy', 'delta': 0.20833333333333334, 'low': 0.11666666666666667, 'high': 0.3, 'wins': 42, 'losses': 17, 'ties': 61}
+Sensitivity 7b {'metric': 'accuracy', 'delta': 0.3333333333333333, 'low': 0.25, 'high': 0.4166666666666667, 'wins': 45, 'losses': 5, 'ties': 70}
+Identical backend rankings 100
+Judge records 24 invalid 4
+Verified 40 checksums and 480 final responses

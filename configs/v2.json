@@ -1,0 +1,27 @@
+{
+  "models": {
+    "3b": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "quantization": "Q4_K_M"
+    },
+    "4b": {
+      "name": "qwen3:4b-instruct",
+      "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "quantization": "Q4_K_M"
+    },
+    "7b": {
+      "name": "qwen2.5:7b",
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "quantization": "Q4_K_M"
+    }
+  },
+  "options": {
+    "temperature": 0,
+    "num_ctx": 4096,
+    "seed": 207
+  },
+  "version": "phase2.1",
+  "max_sentences": 8,
+  "word_budget": 340
+}

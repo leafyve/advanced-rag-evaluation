@@ -1,0 +1,272 @@
+[
+  {
+    "arm": "baseline",
+    "kind": "ambiguous",
+    "n": 12,
+    "correct": 11,
+    "abstained": 11,
+    "flagged": 0,
+    "order_flips": 1
+  },
+  {
+    "arm": "baseline",
+    "kind": "consensus",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "baseline",
+    "kind": "opposition",
+    "n": 12,
+    "correct": 0,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 4
+  },
+  {
+    "arm": "baseline",
+    "kind": "outcome",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "baseline",
+    "kind": "paraphrase",
+    "n": 12,
+    "correct": 0,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "baseline",
+    "kind": "population",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "pair",
+    "kind": "ambiguous",
+    "n": 12,
+    "correct": 11,
+    "abstained": 11,
+    "flagged": 0,
+    "order_flips": 1
+  },
+  {
+    "arm": "pair",
+    "kind": "consensus",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "pair",
+    "kind": "opposition",
+    "n": 12,
+    "correct": 0,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 4
+  },
+  {
+    "arm": "pair",
+    "kind": "outcome",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "pair",
+    "kind": "paraphrase",
+    "n": 12,
+    "correct": 0,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "pair",
+    "kind": "population",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "gate",
+    "kind": "ambiguous",
+    "n": 12,
+    "correct": 11,
+    "abstained": 11,
+    "flagged": 0,
+    "order_flips": 1
+  },
+  {
+    "arm": "gate",
+    "kind": "consensus",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "gate",
+    "kind": "opposition",
+    "n": 12,
+    "correct": 0,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 4
+  },
+  {
+    "arm": "gate",
+    "kind": "outcome",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "gate",
+    "kind": "paraphrase",
+    "n": 12,
+    "correct": 0,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "gate",
+    "kind": "population",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "corroborated",
+    "kind": "ambiguous",
+    "n": 12,
+    "correct": 11,
+    "abstained": 11,
+    "flagged": 0,
+    "order_flips": 1
+  },
+  {
+    "arm": "corroborated",
+    "kind": "consensus",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "corroborated",
+    "kind": "opposition",
+    "n": 12,
+    "correct": 0,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 4
+  },
+  {
+    "arm": "corroborated",
+    "kind": "outcome",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "corroborated",
+    "kind": "paraphrase",
+    "n": 12,
+    "correct": 0,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "corroborated",
+    "kind": "population",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "verified",
+    "kind": "ambiguous",
+    "n": 12,
+    "correct": 11,
+    "abstained": 11,
+    "flagged": 0,
+    "order_flips": 1
+  },
+  {
+    "arm": "verified",
+    "kind": "consensus",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "verified",
+    "kind": "opposition",
+    "n": 12,
+    "correct": 12,
+    "abstained": 12,
+    "flagged": 12,
+    "order_flips": 0
+  },
+  {
+    "arm": "verified",
+    "kind": "outcome",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  },
+  {
+    "arm": "verified",
+    "kind": "paraphrase",
+    "n": 12,
+    "correct": 12,
+    "abstained": 12,
+    "flagged": 12,
+    "order_flips": 0
+  },
+  {
+    "arm": "verified",
+    "kind": "population",
+    "n": 12,
+    "correct": 12,
+    "abstained": 0,
+    "flagged": 0,
+    "order_flips": 0
+  }
+]

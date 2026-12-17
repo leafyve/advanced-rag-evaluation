@@ -1,0 +1,5 @@
+citation_miss,correct_abstention,false_abstention,false_assertion,grounded,retrieval,schema,selection,system,wrong_polarity
+5,32,31,8,21,7,0,4,3b-verbal,12
+12,21,5,19,35,7,0,4,4b-verbal,17
+18,34,14,6,32,7,0,4,7b-verbal,5
+2,35,33,3,5,7,3,30,legacy,2

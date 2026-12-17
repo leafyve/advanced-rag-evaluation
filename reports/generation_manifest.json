@@ -1,0 +1,120 @@
+{
+  "config": {
+    "dataset": "BEIR-SciFact-2021-04-20 + SciFact claims",
+    "seed": 207,
+    "models": {
+      "l6": [
+        "sentence-transformers/all-MiniLM-L6-v2",
+        "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+      ],
+      "l3": [
+        "sentence-transformers/paraphrase-MiniLM-L3-v2",
+        "4ca70771034acceecb2e72475f72050fcdde4ddc"
+      ],
+      "cross": [
+        "cross-encoder/ms-marco-TinyBERT-L2-v2",
+        "81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc"
+      ]
+    },
+    "chunk": {
+      "size": 96,
+      "overlap": 16
+    },
+    "batch": 96,
+    "index": "IndexFlatIP",
+    "k": 10,
+    "pool": 30,
+    "rrf": 60,
+    "dev_n": 100,
+    "architectures": [
+      "bm25",
+      "dense",
+      "hybrid",
+      "rerank",
+      "rewrite",
+      "decompose",
+      "multi",
+      "advanced"
+    ],
+    "generation": {
+      "model": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "provider": "ollama",
+      "prompt": "verdict-v1",
+      "per_label": 12,
+      "k": 3,
+      "options": {
+        "temperature": 0,
+        "num_ctx": 4096,
+        "num_predict": 96
+      },
+      "systems": [
+        "closed",
+        "bm25",
+        "dense",
+        "hybrid",
+        "rerank",
+        "advanced",
+        "filtered",
+        "compressed",
+        "full"
+      ]
+    }
+  },
+  "archives": {
+    "scifact.zip": [
+      "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+      "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165"
+    ],
+    "data.tar.gz": [
+      "https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz",
+      "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be"
+    ]
+  },
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.8.0+cu128",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "config_sha256": "068d8aaa7905cbcf5c11634f57b0dceae7eab8e49a465720227b21175cf0d425",
+  "ids": [
+    "327",
+    "636",
+    "1370",
+    "907",
+    "914",
+    "1144",
+    "1221",
+    "575",
+    "1088",
+    "50",
+    "478",
+    "1282",
+    "1110",
+    "362",
+    "967",
+    "811",
+    "1049",
+    "993",
+    "1278",
+    "536",
+    "1020",
+    "598",
+    "832",
+    "171",
+    "249",
+    "1202",
+    "1207",
+    "384",
+    "294",
+    "1292",
+    "540",
+    "1271",
+    "971",
+    "552",
+    "539",
+    "1140"
+  ],
+  "ollama": "0.40.22",
+  "first_call_ms": 2022.5879999925382,
+  "repeat_call_ms": 2063.3676000288688
+}

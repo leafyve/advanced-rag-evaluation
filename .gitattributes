@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.ipynb text eol=lf
+*.png binary
+# Preserve the measured inputs and report digests on Windows and Linux.
+rag/**/*.py -text diff
+configs/*.json -text
+reports/** -text

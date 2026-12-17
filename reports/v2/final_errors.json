@@ -1,0 +1,50 @@
+[
+  {
+    "citation_miss": 5,
+    "correct_abstention": 32,
+    "false_abstention": 31,
+    "false_assertion": 8,
+    "grounded": 21,
+    "retrieval": 7,
+    "schema": 0,
+    "selection": 4,
+    "system": "3b-verbal",
+    "wrong_polarity": 12
+  },
+  {
+    "citation_miss": 12,
+    "correct_abstention": 21,
+    "false_abstention": 5,
+    "false_assertion": 19,
+    "grounded": 35,
+    "retrieval": 7,
+    "schema": 0,
+    "selection": 4,
+    "system": "4b-verbal",
+    "wrong_polarity": 17
+  },
+  {
+    "citation_miss": 18,
+    "correct_abstention": 34,
+    "false_abstention": 14,
+    "false_assertion": 6,
+    "grounded": 32,
+    "retrieval": 7,
+    "schema": 0,
+    "selection": 4,
+    "system": "7b-verbal",
+    "wrong_polarity": 5
+  },
+  {
+    "citation_miss": 2,
+    "correct_abstention": 35,
+    "false_abstention": 33,
+    "false_assertion": 3,
+    "grounded": 5,
+    "retrieval": 7,
+    "schema": 3,
+    "selection": 30,
+    "system": "legacy",
+    "wrong_polarity": 2
+  }
+]

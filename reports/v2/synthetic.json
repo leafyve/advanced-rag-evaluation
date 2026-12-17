@@ -1,0 +1,536 @@
+[
+  {
+    "qid": "conflict-0",
+    "claim": "The Tivan intervention increased height.",
+    "context": {
+      "study0:0": "The Tivan intervention increased height.",
+      "study1:0": "The Tivan intervention decreased height."
+    },
+    "gold": "NEI",
+    "kind": "conflict",
+    "verdict": "SUPPORT",
+    "references": [
+      "study0:0"
+    ],
+    "explanation": "The model judged that the following evidence supports the claim. [study0:0] The Tivan intervention increased height.",
+    "insufficient": false,
+    "valid": true,
+    "status": "answered",
+    "confidence": 1.0,
+    "calls": [
+      {
+        "content": "{\"e\": [1], \"p\": 100, \"v\": \"S\"}",
+        "input": 164,
+        "output": 21,
+        "stop": "stop",
+        "decode_s": 0.501028,
+        "ms": 872.2954000113532
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "ambiguous-0",
+    "claim": "The Tivan intervention increased height.",
+    "context": {
+      "study0:0": "The Tivan intervention increased mass.",
+      "study1:0": "Tivan affected height. Direction was not reported."
+    },
+    "gold": "NEI",
+    "kind": "ambiguous",
+    "verdict": "NEI",
+    "references": [],
+    "explanation": "Evidence insufficient to resolve the claim.",
+    "insufficient": true,
+    "valid": true,
+    "status": "abstain",
+    "confidence": 0.4,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    2\n  ],\n  \"p\": 40,\n  \"v\": \"N\"\n}",
+        "input": 167,
+        "output": 29,
+        "stop": "stop",
+        "decode_s": 0.753507,
+        "ms": 917.9584999801591
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "multi-0",
+    "claim": "Tivan increased both height and mass.",
+    "context": {
+      "study0:0": "The Tivan intervention increased height.",
+      "study1:0": "The Tivan intervention increased mass."
+    },
+    "gold": "SUPPORT",
+    "kind": "multi",
+    "verdict": "SUPPORT",
+    "references": [
+      "study0:0",
+      "study1:0"
+    ],
+    "explanation": "The model judged that the following evidence supports the claim. [study0:0] The Tivan intervention increased height. [study1:0] The Tivan intervention increased mass.",
+    "insufficient": false,
+    "valid": true,
+    "status": "answered",
+    "confidence": 1.0,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    1,\n    2\n  ],\n  \"p\": 100,\n  \"v\": \"S\"\n}",
+        "input": 165,
+        "output": 34,
+        "stop": "stop",
+        "decode_s": 0.997291,
+        "ms": 1179.8911999794655
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "conflict-1",
+    "claim": "The Nelvo intervention increased temperature.",
+    "context": {
+      "study0:0": "The Nelvo intervention decreased temperature.",
+      "study1:0": "The Nelvo intervention increased temperature."
+    },
+    "gold": "NEI",
+    "kind": "conflict",
+    "verdict": "SUPPORT",
+    "references": [
+      "study1:0"
+    ],
+    "explanation": "The model judged that the following evidence supports the claim. [study1:0] The Nelvo intervention increased temperature.",
+    "insufficient": false,
+    "valid": true,
+    "status": "answered",
+    "confidence": 1.0,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    2\n  ],\n  \"p\": 100,\n  \"v\": \"S\"\n}",
+        "input": 164,
+        "output": 30,
+        "stop": "stop",
+        "decode_s": 0.883654,
+        "ms": 1053.5742999636568
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "ambiguous-1",
+    "claim": "The Nelvo intervention increased temperature.",
+    "context": {
+      "study0:0": "Nelvo affected temperature. Direction was not reported.",
+      "study1:0": "The Nelvo intervention increased speed."
+    },
+    "gold": "NEI",
+    "kind": "ambiguous",
+    "verdict": "NEI",
+    "references": [],
+    "explanation": "Evidence insufficient to resolve the claim.",
+    "insufficient": true,
+    "valid": true,
+    "status": "abstain",
+    "confidence": 0.4,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    1\n  ],\n  \"p\": 40,\n  \"v\": \"N\"\n}",
+        "input": 168,
+        "output": 29,
+        "stop": "stop",
+        "decode_s": 0.962955,
+        "ms": 1121.2476000073366
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "multi-1",
+    "claim": "Nelvo increased both temperature and speed.",
+    "context": {
+      "study0:0": "The Nelvo intervention increased speed.",
+      "study1:0": "The Nelvo intervention decreased temperature."
+    },
+    "gold": "CONTRADICT",
+    "kind": "multi",
+    "verdict": "CONTRADICT",
+    "references": [
+      "study1:0"
+    ],
+    "explanation": "The model judged that the following evidence contradicts the claim. [study1:0] The Nelvo intervention decreased temperature.",
+    "insufficient": false,
+    "valid": true,
+    "status": "answered",
+    "confidence": 0.95,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    2\n  ],\n  \"p\": 95,\n  \"v\": \"C\"\n}",
+        "input": 166,
+        "output": 29,
+        "stop": "stop",
+        "decode_s": 0.952224,
+        "ms": 1151.212900003884
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "conflict-2",
+    "claim": "The Dilpa intervention increased yield.",
+    "context": {
+      "study0:0": "The Dilpa intervention increased yield.",
+      "study1:0": "The Dilpa intervention decreased yield."
+    },
+    "gold": "NEI",
+    "kind": "conflict",
+    "verdict": "SUPPORT",
+    "references": [
+      "study0:0"
+    ],
+    "explanation": "The model judged that the following evidence supports the claim. [study0:0] The Dilpa intervention increased yield.",
+    "insufficient": false,
+    "valid": true,
+    "status": "answered",
+    "confidence": 1.0,
+    "calls": [
+      {
+        "content": "{\"e\": [1], \"p\": 100, \"v\": \"S\"}",
+        "input": 164,
+        "output": 21,
+        "stop": "stop",
+        "decode_s": 0.562739,
+        "ms": 714.2274000216275
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "ambiguous-2",
+    "claim": "The Dilpa intervention increased yield.",
+    "context": {
+      "study0:0": "The Dilpa intervention increased price.",
+      "study1:0": "Dilpa affected yield. Direction was not reported."
+    },
+    "gold": "NEI",
+    "kind": "ambiguous",
+    "verdict": "NEI",
+    "references": [],
+    "explanation": "Evidence insufficient to resolve the claim.",
+    "insufficient": true,
+    "valid": true,
+    "status": "abstain",
+    "confidence": 0.4,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    2\n  ],\n  \"p\": 40,\n  \"v\": \"N\"\n}",
+        "input": 168,
+        "output": 29,
+        "stop": "stop",
+        "decode_s": 0.836932,
+        "ms": 968.6708000372164
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "multi-2",
+    "claim": "Dilpa increased both yield and price.",
+    "context": {
+      "study0:0": "The Dilpa intervention increased yield.",
+      "study1:0": "The Dilpa intervention increased price."
+    },
+    "gold": "SUPPORT",
+    "kind": "multi",
+    "verdict": "SUPPORT",
+    "references": [
+      "study0:0",
+      "study1:0"
+    ],
+    "explanation": "The model judged that the following evidence supports the claim. [study0:0] The Dilpa intervention increased yield. [study1:0] The Dilpa intervention increased price.",
+    "insufficient": false,
+    "valid": true,
+    "status": "answered",
+    "confidence": 1.0,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    1,\n    2\n  ],\n  \"p\": 100,\n  \"v\": \"S\"\n}",
+        "input": 166,
+        "output": 34,
+        "stop": "stop",
+        "decode_s": 0.996488,
+        "ms": 1175.3451999975368
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "conflict-3",
+    "claim": "The Larvi intervention increased density.",
+    "context": {
+      "study0:0": "The Larvi intervention decreased density.",
+      "study1:0": "The Larvi intervention increased density."
+    },
+    "gold": "NEI",
+    "kind": "conflict",
+    "verdict": "SUPPORT",
+    "references": [
+      "study1:0"
+    ],
+    "explanation": "The model judged that the following evidence supports the claim. [study1:0] The Larvi intervention increased density.",
+    "insufficient": false,
+    "valid": true,
+    "status": "answered",
+    "confidence": 1.0,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    2\n  ],\n  \"p\": 100,\n  \"v\": \"S\"\n}",
+        "input": 164,
+        "output": 30,
+        "stop": "stop",
+        "decode_s": 0.931719,
+        "ms": 1071.225100022275
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "ambiguous-3",
+    "claim": "The Larvi intervention increased density.",
+    "context": {
+      "study0:0": "Larvi affected density. Direction was not reported.",
+      "study1:0": "The Larvi intervention increased pressure."
+    },
+    "gold": "NEI",
+    "kind": "ambiguous",
+    "verdict": "NEI",
+    "references": [],
+    "explanation": "Evidence insufficient to resolve the claim.",
+    "insufficient": true,
+    "valid": true,
+    "status": "abstain",
+    "confidence": 0.4,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    1\n  ],\n  \"p\": 40,\n  \"v\": \"N\"\n}",
+        "input": 168,
+        "output": 29,
+        "stop": "stop",
+        "decode_s": 0.889083,
+        "ms": 1003.9877999806777
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "multi-3",
+    "claim": "Larvi increased both density and pressure.",
+    "context": {
+      "study0:0": "The Larvi intervention increased pressure.",
+      "study1:0": "The Larvi intervention decreased density."
+    },
+    "gold": "CONTRADICT",
+    "kind": "multi",
+    "verdict": "CONTRADICT",
+    "references": [
+      "study0:0",
+      "study1:0"
+    ],
+    "explanation": "The model judged that the following evidence contradicts the claim. [study0:0] The Larvi intervention increased pressure. [study1:0] The Larvi intervention decreased density.",
+    "insufficient": false,
+    "valid": true,
+    "status": "answered",
+    "confidence": 0.95,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    1,\n    2\n  ],\n  \"p\": 95,\n  \"v\": \"C\"\n}",
+        "input": 166,
+        "output": 33,
+        "stop": "stop",
+        "decode_s": 1.004902,
+        "ms": 1167.7677999832667
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "conflict-4",
+    "claim": "The Korvan intervention increased speed.",
+    "context": {
+      "study0:0": "The Korvan intervention increased speed.",
+      "study1:0": "The Korvan intervention decreased speed."
+    },
+    "gold": "NEI",
+    "kind": "conflict",
+    "verdict": "SUPPORT",
+    "references": [
+      "study0:0"
+    ],
+    "explanation": "The model judged that the following evidence supports the claim. [study0:0] The Korvan intervention increased speed.",
+    "insufficient": false,
+    "valid": true,
+    "status": "answered",
+    "confidence": 1.0,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    1\n  ],\n  \"p\": 100,\n  \"v\": \"S\"\n}",
+        "input": 164,
+        "output": 30,
+        "stop": "stop",
+        "decode_s": 0.880041,
+        "ms": 1070.754099986516
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "ambiguous-4",
+    "claim": "The Korvan intervention increased speed.",
+    "context": {
+      "study0:0": "The Korvan intervention increased density.",
+      "study1:0": "Korvan affected speed. Direction was not reported."
+    },
+    "gold": "NEI",
+    "kind": "ambiguous",
+    "verdict": "NEI",
+    "references": [],
+    "explanation": "Evidence insufficient to resolve the claim.",
+    "insufficient": true,
+    "valid": true,
+    "status": "abstain",
+    "confidence": 0.3,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    2\n  ],\n  \"p\": 30,\n  \"v\": \"N\"\n}",
+        "input": 168,
+        "output": 29,
+        "stop": "stop",
+        "decode_s": 1.013435,
+        "ms": 1203.5747999907471
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "multi-4",
+    "claim": "Korvan increased both speed and density.",
+    "context": {
+      "study0:0": "The Korvan intervention increased speed.",
+      "study1:0": "The Korvan intervention increased density."
+    },
+    "gold": "SUPPORT",
+    "kind": "multi",
+    "verdict": "SUPPORT",
+    "references": [
+      "study0:0",
+      "study1:0"
+    ],
+    "explanation": "The model judged that the following evidence supports the claim. [study0:0] The Korvan intervention increased speed. [study1:0] The Korvan intervention increased density.",
+    "insufficient": false,
+    "valid": true,
+    "status": "answered",
+    "confidence": 1.0,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    1,\n    2\n  ],\n  \"p\": 100,\n  \"v\": \"S\"\n}",
+        "input": 166,
+        "output": 34,
+        "stop": "stop",
+        "decode_s": 1.073659,
+        "ms": 1254.513500025496
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "conflict-5",
+    "claim": "The Vonsi intervention increased length.",
+    "context": {
+      "study0:0": "The Vonsi intervention decreased length.",
+      "study1:0": "The Vonsi intervention increased length."
+    },
+    "gold": "NEI",
+    "kind": "conflict",
+    "verdict": "SUPPORT",
+    "references": [
+      "study1:0"
+    ],
+    "explanation": "The model judged that the following evidence supports the claim. [study1:0] The Vonsi intervention increased length.",
+    "insufficient": false,
+    "valid": true,
+    "status": "answered",
+    "confidence": 1.0,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    2\n  ],\n  \"p\": 100,\n  \"v\": \"S\"\n}",
+        "input": 167,
+        "output": 30,
+        "stop": "stop",
+        "decode_s": 0.871633,
+        "ms": 1042.5281000207178
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "ambiguous-5",
+    "claim": "The Vonsi intervention increased length.",
+    "context": {
+      "study0:0": "Vonsi affected length. Direction was not reported.",
+      "study1:0": "The Vonsi intervention increased temperature."
+    },
+    "gold": "NEI",
+    "kind": "ambiguous",
+    "verdict": "SUPPORT",
+    "references": [
+      "study0:0"
+    ],
+    "explanation": "The model judged that the following evidence supports the claim. [study0:0] Vonsi affected length. Direction was not reported.",
+    "insufficient": false,
+    "valid": true,
+    "status": "answered",
+    "confidence": 0.4,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    1\n  ],\n  \"p\": 40,\n  \"v\": \"S\"\n}",
+        "input": 170,
+        "output": 29,
+        "stop": "stop",
+        "decode_s": 0.830556,
+        "ms": 1014.1850999789312
+      }
+    ],
+    "model": "4b"
+  },
+  {
+    "qid": "multi-5",
+    "claim": "Vonsi increased both length and temperature.",
+    "context": {
+      "study0:0": "The Vonsi intervention increased temperature.",
+      "study1:0": "The Vonsi intervention decreased length."
+    },
+    "gold": "CONTRADICT",
+    "kind": "multi",
+    "verdict": "CONTRADICT",
+    "references": [
+      "study1:0"
+    ],
+    "explanation": "The model judged that the following evidence contradicts the claim. [study1:0] The Vonsi intervention decreased length.",
+    "insufficient": false,
+    "valid": true,
+    "status": "answered",
+    "confidence": 0.95,
+    "calls": [
+      {
+        "content": "{\n  \"e\": [\n    2\n  ],\n  \"p\": 95,\n  \"v\": \"C\"\n}",
+        "input": 168,
+        "output": 29,
+        "stop": "stop",
+        "decode_s": 0.798956,
+        "ms": 958.1548999994993
+      }
+    ],
+    "model": "4b"
+  }
+]

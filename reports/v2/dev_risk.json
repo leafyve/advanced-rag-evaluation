@@ -1,0 +1,362 @@
+[
+  {
+    "system": "3b-direct",
+    "threshold": 1.0,
+    "coverage": 0.05555555555555555,
+    "risk": 1.0
+  },
+  {
+    "system": "3b-direct",
+    "threshold": 0.96,
+    "coverage": 0.1111111111111111,
+    "risk": 0.5
+  },
+  {
+    "system": "3b-direct",
+    "threshold": 0.95,
+    "coverage": 0.8333333333333334,
+    "risk": 0.6
+  },
+  {
+    "system": "4b-chunk",
+    "threshold": 0.95,
+    "coverage": 0.2222222222222222,
+    "risk": 0.25
+  },
+  {
+    "system": "4b-chunk",
+    "threshold": 0.9,
+    "coverage": 0.5555555555555556,
+    "risk": 0.5
+  },
+  {
+    "system": "4b-chunk",
+    "threshold": 0.85,
+    "coverage": 0.6666666666666666,
+    "risk": 0.4166666666666667
+  },
+  {
+    "system": "4b-chunk",
+    "threshold": 0.8,
+    "coverage": 0.7777777777777778,
+    "risk": 0.42857142857142855
+  },
+  {
+    "system": "4b-chunk",
+    "threshold": 0.75,
+    "coverage": 0.9444444444444444,
+    "risk": 0.4117647058823529
+  },
+  {
+    "system": "4b-chunk",
+    "threshold": 0.6,
+    "coverage": 1.0,
+    "risk": 0.3888888888888889
+  },
+  {
+    "system": "4b-closed",
+    "threshold": 0.9,
+    "coverage": 0.1111111111111111,
+    "risk": 0.5
+  },
+  {
+    "system": "4b-closed",
+    "threshold": 0.85,
+    "coverage": 0.16666666666666666,
+    "risk": 0.6666666666666666
+  },
+  {
+    "system": "4b-closed",
+    "threshold": 0.7,
+    "coverage": 0.2222222222222222,
+    "risk": 0.5
+  },
+  {
+    "system": "4b-closed",
+    "threshold": 0.3,
+    "coverage": 0.7222222222222222,
+    "risk": 0.5384615384615384
+  },
+  {
+    "system": "4b-closed",
+    "threshold": 0.1,
+    "coverage": 0.9444444444444444,
+    "risk": 0.5882352941176471
+  },
+  {
+    "system": "4b-compact",
+    "threshold": 0.9,
+    "coverage": 0.3888888888888889,
+    "risk": 0.5714285714285714
+  },
+  {
+    "system": "4b-decompose",
+    "threshold": 0.95,
+    "coverage": 0.3888888888888889,
+    "risk": 0.14285714285714285
+  },
+  {
+    "system": "4b-decompose",
+    "threshold": 0.9,
+    "coverage": 0.8333333333333334,
+    "risk": 0.26666666666666666
+  },
+  {
+    "system": "4b-decompose",
+    "threshold": 0.75,
+    "coverage": 0.9444444444444444,
+    "risk": 0.35294117647058826
+  },
+  {
+    "system": "4b-direct",
+    "threshold": 0.95,
+    "coverage": 0.4444444444444444,
+    "risk": 0.5
+  },
+  {
+    "system": "4b-direct",
+    "threshold": 0.9,
+    "coverage": 0.7222222222222222,
+    "risk": 0.5384615384615384
+  },
+  {
+    "system": "4b-direct",
+    "threshold": 0.8,
+    "coverage": 0.8333333333333334,
+    "risk": 0.5333333333333333
+  },
+  {
+    "system": "4b-direct",
+    "threshold": 0.75,
+    "coverage": 0.9444444444444444,
+    "risk": 0.5882352941176471
+  },
+  {
+    "system": "4b-extract",
+    "threshold": 0.95,
+    "coverage": 0.2222222222222222,
+    "risk": 0.25
+  },
+  {
+    "system": "4b-extract",
+    "threshold": 0.75,
+    "coverage": 0.2777777777777778,
+    "risk": 0.2
+  },
+  {
+    "system": "4b-few",
+    "threshold": 0.95,
+    "coverage": 0.3333333333333333,
+    "risk": 0.16666666666666666
+  },
+  {
+    "system": "4b-few",
+    "threshold": 0.9,
+    "coverage": 0.7777777777777778,
+    "risk": 0.35714285714285715
+  },
+  {
+    "system": "4b-few",
+    "threshold": 0.85,
+    "coverage": 0.8888888888888888,
+    "risk": 0.4375
+  },
+  {
+    "system": "4b-hop",
+    "threshold": 0.95,
+    "coverage": 0.4444444444444444,
+    "risk": 0.375
+  },
+  {
+    "system": "4b-hop",
+    "threshold": 0.9,
+    "coverage": 0.7222222222222222,
+    "risk": 0.46153846153846156
+  },
+  {
+    "system": "4b-hop",
+    "threshold": 0.8,
+    "coverage": 0.8333333333333334,
+    "risk": 0.4666666666666667
+  },
+  {
+    "system": "4b-hop",
+    "threshold": 0.75,
+    "coverage": 0.9444444444444444,
+    "risk": 0.47058823529411764
+  },
+  {
+    "system": "4b-hop",
+    "threshold": 0.7,
+    "coverage": 1.0,
+    "risk": 0.5
+  },
+  {
+    "system": "4b-incomplete",
+    "threshold": 0.95,
+    "coverage": 0.4444444444444444,
+    "risk": 0.25
+  },
+  {
+    "system": "4b-incomplete",
+    "threshold": 0.8,
+    "coverage": 0.5,
+    "risk": 0.3333333333333333
+  },
+  {
+    "system": "4b-incomplete",
+    "threshold": 0.7,
+    "coverage": 0.6111111111111112,
+    "risk": 0.36363636363636365
+  },
+  {
+    "system": "4b-incomplete",
+    "threshold": 0.6,
+    "coverage": 0.6666666666666666,
+    "risk": 0.3333333333333333
+  },
+  {
+    "system": "4b-oracle",
+    "threshold": 0.95,
+    "coverage": 0.4444444444444444,
+    "risk": 0.5
+  },
+  {
+    "system": "4b-oracle",
+    "threshold": 0.9,
+    "coverage": 0.5555555555555556,
+    "risk": 0.4
+  },
+  {
+    "system": "4b-oracle",
+    "threshold": 0.8,
+    "coverage": 0.7777777777777778,
+    "risk": 0.42857142857142855
+  },
+  {
+    "system": "4b-oracle",
+    "threshold": 0.7,
+    "coverage": 0.8333333333333334,
+    "risk": 0.4666666666666667
+  },
+  {
+    "system": "4b-rewrite",
+    "threshold": 0.95,
+    "coverage": 0.3888888888888889,
+    "risk": 0.42857142857142855
+  },
+  {
+    "system": "4b-rewrite",
+    "threshold": 0.9,
+    "coverage": 0.7222222222222222,
+    "risk": 0.46153846153846156
+  },
+  {
+    "system": "4b-rewrite",
+    "threshold": 0.8,
+    "coverage": 0.8333333333333334,
+    "risk": 0.4666666666666667
+  },
+  {
+    "system": "4b-rewrite",
+    "threshold": 0.75,
+    "coverage": 0.9444444444444444,
+    "risk": 0.5294117647058824
+  },
+  {
+    "system": "4b-samechunk",
+    "threshold": 0.9,
+    "coverage": 0.6666666666666666,
+    "risk": 0.4166666666666667
+  },
+  {
+    "system": "4b-samechunk",
+    "threshold": 0.65,
+    "coverage": 0.7777777777777778,
+    "risk": 0.42857142857142855
+  },
+  {
+    "system": "4b-short",
+    "threshold": 0.95,
+    "coverage": 0.2777777777777778,
+    "risk": 0.2
+  },
+  {
+    "system": "4b-short",
+    "threshold": 0.9,
+    "coverage": 0.5555555555555556,
+    "risk": 0.4
+  },
+  {
+    "system": "4b-short",
+    "threshold": 0.8,
+    "coverage": 0.6111111111111112,
+    "risk": 0.36363636363636365
+  },
+  {
+    "system": "4b-short",
+    "threshold": 0.75,
+    "coverage": 0.7777777777777778,
+    "risk": 0.42857142857142855
+  },
+  {
+    "system": "4b-subqueries",
+    "threshold": 0.95,
+    "coverage": 0.3888888888888889,
+    "risk": 0.42857142857142855
+  },
+  {
+    "system": "4b-subqueries",
+    "threshold": 0.9,
+    "coverage": 0.6111111111111112,
+    "risk": 0.45454545454545453
+  },
+  {
+    "system": "4b-subqueries",
+    "threshold": 0.8,
+    "coverage": 0.7222222222222222,
+    "risk": 0.46153846153846156
+  },
+  {
+    "system": "4b-subqueries",
+    "threshold": 0.75,
+    "coverage": 0.8333333333333334,
+    "risk": 0.5333333333333333
+  },
+  {
+    "system": "4b-subqueries",
+    "threshold": 0.7,
+    "coverage": 0.9444444444444444,
+    "risk": 0.47058823529411764
+  },
+  {
+    "system": "4b-verbal",
+    "threshold": 0.9,
+    "coverage": 0.7222222222222222,
+    "risk": 0.38461538461538464
+  },
+  {
+    "system": "4b-verbal",
+    "threshold": 0.65,
+    "coverage": 0.8333333333333334,
+    "risk": 0.3333333333333333
+  },
+  {
+    "system": "4b-verify",
+    "threshold": 0.95,
+    "coverage": 0.7777777777777778,
+    "risk": 0.35714285714285715
+  },
+  {
+    "system": "4b-verify",
+    "threshold": 0.9,
+    "coverage": 0.8888888888888888,
+    "risk": 0.375
+  },
+  {
+    "system": "4b-verify",
+    "threshold": 0.8,
+    "coverage": 0.9444444444444444,
+    "risk": 0.4117647058823529
+  }
+]

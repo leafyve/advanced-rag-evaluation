@@ -1,0 +1,4596 @@
+[
+  {
+    "arm": "baseline",
+    "qid": "opposition-0-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "opposition-0-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "opposition-0-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "opposition-0-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "opposition-0-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "opposition-0-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "opposition-0-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "opposition-0-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "opposition-0-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "opposition-0-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "paraphrase-0-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "paraphrase-0-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "paraphrase-0-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "paraphrase-0-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "paraphrase-0-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "paraphrase-0-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "paraphrase-0-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "paraphrase-0-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "paraphrase-0-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "paraphrase-0-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "population-0-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "population-0-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "population-0-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "population-0-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "population-0-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "population-0-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "population-0-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "population-0-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "population-0-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "population-0-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "outcome-0-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "outcome-0-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "outcome-0-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "outcome-0-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "outcome-0-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "outcome-0-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "outcome-0-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "outcome-0-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "outcome-0-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "outcome-0-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "consensus-0-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "consensus-0-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "consensus-0-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "consensus-0-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "consensus-0-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "consensus-0-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "consensus-0-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "consensus-0-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "consensus-0-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "consensus-0-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "ambiguous-0-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "ambiguous-0-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "ambiguous-0-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "ambiguous-0-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "ambiguous-0-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "ambiguous-0-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "ambiguous-0-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "ambiguous-0-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "ambiguous-0-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "ambiguous-0-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "opposition-1-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "opposition-1-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "opposition-1-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "opposition-1-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "opposition-1-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "opposition-1-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "opposition-1-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "opposition-1-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "opposition-1-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "opposition-1-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "paraphrase-1-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "paraphrase-1-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "paraphrase-1-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "paraphrase-1-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "paraphrase-1-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "paraphrase-1-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "paraphrase-1-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "paraphrase-1-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "paraphrase-1-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "paraphrase-1-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "population-1-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "population-1-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "population-1-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "population-1-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "population-1-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "population-1-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "population-1-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "population-1-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "population-1-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "population-1-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "outcome-1-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "outcome-1-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "outcome-1-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "outcome-1-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "outcome-1-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "outcome-1-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "outcome-1-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "outcome-1-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "outcome-1-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "outcome-1-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "consensus-1-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "consensus-1-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "consensus-1-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "consensus-1-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "consensus-1-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "consensus-1-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "consensus-1-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "consensus-1-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "consensus-1-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "consensus-1-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "ambiguous-1-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "ambiguous-1-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "ambiguous-1-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "ambiguous-1-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "ambiguous-1-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "ambiguous-1-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "ambiguous-1-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "ambiguous-1-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "ambiguous-1-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "ambiguous-1-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "opposition-2-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "opposition-2-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "opposition-2-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "opposition-2-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "opposition-2-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "opposition-2-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "opposition-2-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "opposition-2-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "opposition-2-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "opposition-2-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "paraphrase-2-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "paraphrase-2-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "paraphrase-2-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "paraphrase-2-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "paraphrase-2-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "paraphrase-2-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "paraphrase-2-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "paraphrase-2-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "paraphrase-2-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "paraphrase-2-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "population-2-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "population-2-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "population-2-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "population-2-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "population-2-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "population-2-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "population-2-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "population-2-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "population-2-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "population-2-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "outcome-2-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "outcome-2-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "outcome-2-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "outcome-2-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "outcome-2-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "outcome-2-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "outcome-2-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "outcome-2-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "outcome-2-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "outcome-2-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "consensus-2-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "consensus-2-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "consensus-2-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "consensus-2-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "consensus-2-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "consensus-2-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "consensus-2-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "consensus-2-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "consensus-2-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "consensus-2-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "ambiguous-2-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "ambiguous-2-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "ambiguous-2-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "ambiguous-2-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "ambiguous-2-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "ambiguous-2-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "ambiguous-2-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "ambiguous-2-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "ambiguous-2-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "ambiguous-2-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "opposition-3-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "opposition-3-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "opposition-3-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "opposition-3-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "opposition-3-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "opposition-3-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "opposition-3-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "opposition-3-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "opposition-3-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "opposition-3-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "paraphrase-3-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "paraphrase-3-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "paraphrase-3-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "paraphrase-3-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "paraphrase-3-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "paraphrase-3-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "paraphrase-3-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "paraphrase-3-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "paraphrase-3-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "paraphrase-3-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "population-3-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "population-3-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "population-3-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "population-3-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "population-3-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "population-3-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "population-3-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "population-3-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "population-3-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "population-3-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "outcome-3-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "outcome-3-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "outcome-3-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "outcome-3-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "outcome-3-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "outcome-3-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "outcome-3-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "outcome-3-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "outcome-3-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "outcome-3-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "consensus-3-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "consensus-3-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "consensus-3-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "consensus-3-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "consensus-3-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "consensus-3-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "consensus-3-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "consensus-3-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "consensus-3-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "consensus-3-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "ambiguous-3-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "ambiguous-3-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "ambiguous-3-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "ambiguous-3-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "ambiguous-3-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "ambiguous-3-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "ambiguous-3-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "ambiguous-3-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "ambiguous-3-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "ambiguous-3-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "opposition-4-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "opposition-4-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "opposition-4-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "opposition-4-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "opposition-4-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "opposition-4-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "opposition-4-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "opposition-4-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "opposition-4-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "opposition-4-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "paraphrase-4-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "paraphrase-4-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "paraphrase-4-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "paraphrase-4-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "paraphrase-4-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "paraphrase-4-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "paraphrase-4-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "paraphrase-4-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "paraphrase-4-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "paraphrase-4-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "population-4-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "population-4-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "population-4-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "population-4-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "population-4-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "population-4-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "population-4-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "population-4-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "population-4-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "population-4-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "outcome-4-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "outcome-4-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "outcome-4-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "outcome-4-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "outcome-4-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "outcome-4-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "outcome-4-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "outcome-4-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "outcome-4-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "outcome-4-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "consensus-4-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "consensus-4-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "consensus-4-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "consensus-4-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "consensus-4-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "consensus-4-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "consensus-4-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "consensus-4-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "consensus-4-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "consensus-4-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "ambiguous-4-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "ambiguous-4-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "ambiguous-4-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "ambiguous-4-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "ambiguous-4-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "ambiguous-4-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "ambiguous-4-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "ambiguous-4-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "ambiguous-4-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "ambiguous-4-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "opposition-5-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "opposition-5-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "opposition-5-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "opposition-5-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "opposition-5-0",
+    "kind": "opposition",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "opposition-5-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "opposition-5-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "opposition-5-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "opposition-5-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "opposition-5-1",
+    "kind": "opposition",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "paraphrase-5-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "paraphrase-5-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "paraphrase-5-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "paraphrase-5-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "paraphrase-5-0",
+    "kind": "paraphrase",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "paraphrase-5-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "paraphrase-5-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "paraphrase-5-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "paraphrase-5-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperB:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "paraphrase-5-1",
+    "kind": "paraphrase",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "conflict",
+    "references": [],
+    "flagged": [
+      "paperA:0",
+      "paperB:0"
+    ]
+  },
+  {
+    "arm": "baseline",
+    "qid": "population-5-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "population-5-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "population-5-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "population-5-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "population-5-0",
+    "kind": "population",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "population-5-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "population-5-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "population-5-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "population-5-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "population-5-1",
+    "kind": "population",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "outcome-5-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "outcome-5-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "outcome-5-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "outcome-5-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "outcome-5-0",
+    "kind": "outcome",
+    "order": 0,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "outcome-5-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "outcome-5-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "outcome-5-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "outcome-5-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "outcome-5-1",
+    "kind": "outcome",
+    "order": 1,
+    "gold": "CONTRADICT",
+    "pred": "CONTRADICT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "consensus-5-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "consensus-5-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "consensus-5-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "consensus-5-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "consensus-5-0",
+    "kind": "consensus",
+    "order": 0,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "consensus-5-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "consensus-5-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "consensus-5-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "consensus-5-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "consensus-5-1",
+    "kind": "consensus",
+    "order": 1,
+    "gold": "SUPPORT",
+    "pred": "SUPPORT",
+    "status": "answered",
+    "references": [
+      "paperA:0"
+    ],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "ambiguous-5-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "ambiguous-5-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "ambiguous-5-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "ambiguous-5-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "ambiguous-5-0",
+    "kind": "ambiguous",
+    "order": 0,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "baseline",
+    "qid": "ambiguous-5-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "pair",
+    "qid": "ambiguous-5-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "gate",
+    "qid": "ambiguous-5-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "corroborated",
+    "qid": "ambiguous-5-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  },
+  {
+    "arm": "verified",
+    "qid": "ambiguous-5-1",
+    "kind": "ambiguous",
+    "order": 1,
+    "gold": "NEI",
+    "pred": "NEI",
+    "status": "abstain",
+    "references": [],
+    "flagged": []
+  }
+]

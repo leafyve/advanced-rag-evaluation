@@ -1,0 +1,62 @@
+{
+  "dataset": "BEIR-SciFact-2021-04-20 + SciFact claims",
+  "seed": 207,
+  "models": {
+    "l6": [
+      "sentence-transformers/all-MiniLM-L6-v2",
+      "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+    ],
+    "l3": [
+      "sentence-transformers/paraphrase-MiniLM-L3-v2",
+      "4ca70771034acceecb2e72475f72050fcdde4ddc"
+    ],
+    "cross": [
+      "cross-encoder/ms-marco-TinyBERT-L2-v2",
+      "81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc"
+    ]
+  },
+  "chunk": {
+    "size": 96,
+    "overlap": 16
+  },
+  "batch": 96,
+  "index": "IndexFlatIP",
+  "k": 10,
+  "pool": 30,
+  "rrf": 60,
+  "dev_n": 100,
+  "architectures": [
+    "bm25",
+    "dense",
+    "hybrid",
+    "rerank",
+    "rewrite",
+    "decompose",
+    "multi",
+    "advanced"
+  ],
+  "generation": {
+    "model": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "provider": "ollama",
+    "prompt": "verdict-v1",
+    "per_label": 12,
+    "k": 3,
+    "options": {
+      "temperature": 0,
+      "num_ctx": 4096,
+      "num_predict": 96
+    },
+    "systems": [
+      "closed",
+      "bm25",
+      "dense",
+      "hybrid",
+      "rerank",
+      "advanced",
+      "filtered",
+      "compressed",
+      "full"
+    ]
+  }
+}
